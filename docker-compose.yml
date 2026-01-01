@@ -1,0 +1,9 @@
+services:
+  chronus-mcp:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - TRANSPORT=sse
+      - PORT=3000
+    restart: always

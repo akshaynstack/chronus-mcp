@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "chronus-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "chronus-mcp"
+      ],
+      "env": {}
+    }
+  }
+}
